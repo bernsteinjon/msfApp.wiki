@@ -4,4 +4,4 @@ The main problem we are trying to address through the development of SchoolRoute
 
 Our main objective through the development of SchoolRoute is to get students in school, every day.  We believe that consistent attendance is an integral and overlooked aspect of this issue.  While getting students to school more often is achievable, we believe we can design a system that encourages students to be in school every day.  We believe that by combatting attendance issues in their earliest stages, we can make a difference in the number of students that are able to graduate by their expected graduation date. We aim to address this issue by incentivizing members of the Trenton Public School system, through some reward system, to use our system to ensure that their students are showing up at school every day.
 
- ![CollabProjGroup2 useCase](https://user-images.githubusercontent.com/54952108/65716046-5c3b7100-e06c-11e9-8408-fa70630bb153.png))
+ ![CollabProjGroup2 useCase](https://user-images.githubusercontent.com/54952108/65716046-5c3b7100-e06c-11e9-8408-fa70630bb153.png)
