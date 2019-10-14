@@ -36,7 +36,7 @@ The biggest legal issue we may encounter relate to privacy; namely that of the v
 * **Redeem Prize:** Admin and Teachers will be allowed to redeem points from a student for prizes.
 * **View Checkpoints:** Teachers, Parents, Volunteers, and Admin will have the ability to view the location of all checkpoints and what volunteer is stationed at each.
 ## Use Case Diagram for the system in correct UML notation, using Lucidchart.
-
+![](https://i.imgur.com/T5RsXDu.jpg)
 ## Analysis Class Diagram for the system in correct UML notation, using Lucidchart.
 
 ## Security - specify the requirements, and security features you will provide.
