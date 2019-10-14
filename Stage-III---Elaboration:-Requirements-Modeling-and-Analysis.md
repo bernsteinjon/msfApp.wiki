@@ -23,18 +23,18 @@ Ideally, we won’t run into too many legal issues with the current state of our
 The biggest legal issue we may encounter relate to privacy; namely that of the volunteers. As they will have a profile, certain details will be publicly available to all users. Ideally, the vetting of volunteers will be handled by Mercer Street Friends before the volunteers are added to our system. As such we will not be dealing with any particularly sensitive data in our app. We will only store what is immediately relevant. Any legal or personal data will be processed by MSF before volunteers are added to our app. Even as such, we will likely have a consent protocol in place to ensure that volunteers allow the info we do display to be shown.
 
 ## Detailed (step-by-step) Use Case Descriptions for all the use cases you will implement.
-* Login: allow users to log in to their personal accounts.
-* Create Volunteer Profile: Allow volunteers to create their own profile page containing their picture, name, and additional information.
-* Edit Volunteer Profile: Volunteers and Admin will have the ability to edit the volunteer profile page.
-* View Volunteer Profile: Teachers, Parents, Volunteers and admin accounts will be able to view Volunteer profile accounts.
-* Approve Volunteer: Admin will have the ability to approve a volunteer, which allows the volunteer to be stationed at checkpoints.
-* Create Checkpoint: Admin will have the ability to create checkpoints along safe corridors routes.
-* Disable/Delete Checkpoints: Admin will have the ability to disable/delete checkpoints.
-* Register Student: Parents and Admin will have the ability to register a student, which allows for student attendance to be taken at checkpoints.
-* Checkpoint Attendance: Volunteers will have the ability to mark students present at their checkpoints.
-* Mark School Arrival: Teachers and Admin will be able to mark students present at school.
-* Redeem Prize: Admin and Teachers will be allowed to redeem points from a student for prizes.
-* View Checkpoints: Teachers, Parents, Volunteers, and Admin will have the ability to view the location of all checkpoints and what volunteer is stationed at each.
+* **Login:** allow users to log in to their personal accounts.
+* **Create Volunteer Profile:** Allow volunteers to create their own profile page containing their picture, name, and additional information.
+* **Edit Volunteer Profile:** Volunteers and Admin will have the ability to edit the volunteer profile page.
+* **View Volunteer Profile:** Teachers, Parents, Volunteers and admin accounts will be able to view Volunteer profile accounts.
+* **Approve Volunteer:** Admin will have the ability to approve a volunteer, which allows the volunteer to be stationed at checkpoints.
+* **Create Checkpoint:** Admin will have the ability to create checkpoints along safe corridors routes.
+* **Disable/Delete Checkpoints:** Admin will have the ability to disable/delete checkpoints.
+* **Register Student:** Parents and Admin will have the ability to register a student, which allows for student attendance to be taken at checkpoints.
+* **Checkpoint Attendance:** Volunteers will have the ability to mark students present at their checkpoints.
+* **Mark School Arrival:** Teachers and Admin will be able to mark students present at school.
+* **Redeem Prize:** Admin and Teachers will be allowed to redeem points from a student for prizes.
+* **View Checkpoints:** Teachers, Parents, Volunteers, and Admin will have the ability to view the location of all checkpoints and what volunteer is stationed at each.
 ## Use Case Diagram for the system in correct UML notation, using Lucidchart.
 
 ## Analysis Class Diagram for the system in correct UML notation, using Lucidchart.
