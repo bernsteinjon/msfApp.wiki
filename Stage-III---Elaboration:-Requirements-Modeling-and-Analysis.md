@@ -23,18 +23,194 @@ Ideally, we won’t run into too many legal issues with the current state of our
 The biggest legal issue we may encounter relate to privacy; namely that of the volunteers. As they will have a profile, certain details will be publicly available to all users. Ideally, the vetting of volunteers will be handled by Mercer Street Friends before the volunteers are added to our system. As such we will not be dealing with any particularly sensitive data in our app. We will only store what is immediately relevant. Any legal or personal data will be processed by MSF before volunteers are added to our app. Even as such, we will likely have a consent protocol in place to ensure that volunteers allow the info we do display to be shown.
 
 ## Detailed (step-by-step) Use Case Descriptions for all the use cases you will implement.
-* **Login:** allow users to log in to their personal accounts.
-* **Create Volunteer Profile:** Allow volunteers to create their own profile page containing their picture, name, and additional information.
-* **Edit Volunteer Profile:** Volunteers and Admin will have the ability to edit the volunteer profile page.
-* **View Volunteer Profile:** Teachers, Parents, Volunteers and admin accounts will be able to view Volunteer profile accounts.
-* **Approve Volunteer:** Admin will have the ability to approve a volunteer, which allows the volunteer to be stationed at checkpoints.
-* **Create Checkpoint:** Admin will have the ability to create checkpoints along safe corridors routes.
-* **Disable/Delete Checkpoints:** Admin will have the ability to disable/delete checkpoints.
-* **Register Student:** Parents and Admin will have the ability to register a student, which allows for student attendance to be taken at checkpoints.
-* **Checkpoint Attendance:** Volunteers will have the ability to mark students present at their checkpoints.
-* **Mark School Arrival:** Teachers and Admin will be able to mark students present at school.
-* **Redeem Prize:** Admin and Teachers will be allowed to redeem points from a student for prizes.
-* **View Checkpoints:** Teachers, Parents, Volunteers, and Admin will have the ability to view the location of all checkpoints and what volunteer is stationed at each.
+**Login: **
+	**Primary Actor:** Volunteers, Teachers, Parents, Admin
+	**Goal in context:** allow users to log in to their personal accounts.
+	**Preconditions: **Provide correct username and password, and not currently logged in
+	**Trigger:** Login button on main page of web app
+	**Scenario: **
+1. Volunteers, Teachers, Parents, or Admin
+2. Users type in username and password
+3. Users press the log in button
+	**Exceptions:**
+1. ID or password is incorrect
+**	Open Issues:**
+1. What happens if the user forgets their password
+	
+**Edit Volunteer Profile: **
+	**Primary Actor:** Volunteers
+	**Goal in context:** Allow volunteers to edit their own profile page containing their picture, name, and additional information.
+	**Preconditions:** Loged in to voluneteer account
+	**Trigger:** press the edit profile button
+	**Scenario: **
+1. Volunteer successfully logs into their account.
+2. The volunteer presses the edit profile button.
+**	Exceptions:**
+1. Volunteer failed to log in
+2. User does not have a volunteer account
+**	Open Issues:**
+1. What is stopping volunteers from posting potentially harmful content on their profile?
+2. Should the admin have to approve volunteer profiles?
+
+**View Volunteer Profile: **
+	**Primary Actor:** Teachers, Parents, Volunteers and admin
+**	Goal in context: **Teachers, Parents, Volunteers and admin accounts will be able to view Volunteer profile accounts.
+	**Preconditions: **User must be logged in
+	**Trigger: **Pressing “Volunteers” button
+	**Scenario: **
+1. User successfully logs in
+2. User presses “Volunteers” button
+**	Exceptions:**
+1. User fails to log in 
+**	Open Issues:**
+1. Should all users have the ability to see the full list of volunteers for their school or should the list be limited to volunteers relevant to each user?
+
+**Approve Volunteer: **
+	**Primary Actor: **Admin
+**	Goal in context: **Admin will have the ability to approve a volunteer, which allows the volunteer to be stationed at checkpoints.
+**	Preconditions: **Volunteer account has been created
+**	Trigger: **Admin presses “Approve” button in the volunteers profile
+**	Scenario: **
+1. Admin successfully logs in
+2. Admin presses “view pending volunteers” button
+3. Admin selects and views volunteer profile within the pending list
+4. Admin presses “Approve” button in the volunteers profile
+**	Exceptions:**
+1. Admin fails to log in
+2. There are no pending volunteers
+**	Open Issues:**
+1. Should admin be the only person to determine if a volunteer is responsible and with good intentions?
+
+**Create Checkpoint: **
+	**Primary Actor: **Admin 
+**	Goal in context: **Admin will have the ability to create checkpoints along safe corridor routes.
+**	Preconditions: **Route has been determined
+**	Trigger: **Admin chooses “Create Checkpoint” button
+**	Scenario: **
+1. Admin logs in successfully
+2. Navigates to the “Create Checkpoint” button
+3. Fills in relevant information for the given checkpoint (location, etc)
+**	Exceptions:**
+1. Admin fails to log in
+2. Given location is out of range of the safe corridor
+**	Open Issues:**
+1. What is preventing people with bad intentions from finding and targetting the checkpoint locations?
+
+**Disable/Delete Checkpoints: **
+	**Primary Actor: **Admin
+**	Goal in context: **Admin will have the ability to disable/delete checkpoints.
+**	Preconditions: **Checkpoint has been created
+**	Trigger: **
+**	Scenario: **
+1. Admin successfully logs in
+2. Admin navigates to the Checkpoint Edit page
+3. Selects the appropriate checkpoint
+4. Chooses to disable/delete the checkpoint
+**	Exceptions:**
+1. Admin fails to log in
+**	Open Issues:**
+1. How will deleting an intermediate checkpoint affect overall routing?
+
+**Register Student: **
+**Primary Actor: **Parent, Admin
+	**Goal in context: **Parents and Admin will have the ability to register a student, which allows for student attendance to be taken at checkpoints.
+	**Preconditions: **Parent/Admin is logged in to a valid account
+	**Trigger: **User chooses the “Register Student” page
+	**Scenario: **
+1. Parent/Admin logs in
+2. Choses “Register Student”
+3. Fills in pertinent information for the student account
+**	Exceptions:**
+1. Parent/Admin fails to log in
+**	Open Issues:**
+1. How to validate student information being entered by user?
+
+**Checkpoint Attendance: **
+	**Primary Actor: **Volunteer
+**	Goal in context: **Volunteers will have the ability to mark students present at their checkpoints.
+**	Preconditions: **Volunteer is at the checkpoint
+**	Trigger: **Volunteer selects the student and chooses “Arrived at Checkpoint”
+**	Scenario: **
+1. Volunteer logs in
+2. Navigates to the roster of students for their checkpoint
+3. Finds the student
+4. Marks “Arrived at Checkpoint”
+**	Exceptions:**
+1. Volunteer fails to log in
+2. Student does not have a profile
+3. Student is not included in their route roster
+**	Open Issues:**
+1. Should each volunteer have the full roster of students, or only those forecasted to pass their checkpoint?
+
+**Mark School Arrival: **
+	**Primary Actor: **Teachers and Admin
+**	Goal in context: **Teachers and Admin will be able to mark students present at school.
+**	Preconditions: **Successfully logged onto a teacher or admin account, must have students registered in the system, and the student must not previously be marked present.
+**	Trigger: **Teacher or Admin press the “present” button on a student.
+**	Scenario: **
+1. Teacher or Admin successfully login
+2. View the list of students registered
+3. Press the “Present” button on students that are present.
+**	Exceptions:**
+1. Teacher or Admin Failed to successfully login
+2. No students are registered
+3. All students are already marked present
+**	Open Issues:**
+1. Should a student be able to be marked present if the student did not check in at a check point?
+
+**Redeem Points: **
+	**Primary Actor: **Admin and Teachers
+**	Goal in context: **Admin and Teachers will be allowed to redeem points from a student for prizes.
+**	Preconditions: **Successfully logged onto a teacher or admin account, student has accumulated points.
+**	Trigger:  **Enter how many points to redeem then press the “redeem” button
+**	Scenario: **
+1. Successfully logged onto a teacher or admin account
+2. Navigate to the roster of students
+3. Select student name
+4. Enter number of points to be redeemed
+5. Press the “redeem” button
+**	Exceptions:**
+1. Teacher or Admin Failed to successfully login
+2. No registered students
+3. Student have no points accumulated
+**	Open Issues:**
+1. Should there be a way to keep track of the students points history.
+
+**View Checkpoints: **
+	**Primary Actor: **Teachers, Parents, Volunteers, and Admin
+**	Goal in context: **Teachers, Parents, Volunteers, and Admin will have the ability to view the location of all checkpoints and what volunteer is stationed at each.
+**	Preconditions: **Must be logged into account, checkpoints must be present in the system, volunteers must be assigned to checkpoints.
+**	Trigger: **User chooses the “Route Map” button
+**	Scenario: **
+1. User logs in
+2. Chooses “Route Map”
+3. Can select checkpoints as nodes on map
+4. Picking a checkpoint will display the profile of the assigned volunteer
+**	Exceptions:**
+1. Login failure
+2. Checkpoints have not yet been determined
+3. Checkpoints have not yet been assigned to volunteers
+**	Open Issues:**
+1. Should users see the whole profile, or just the name of the volunteer?
+2. Would parents see all checkpoints on all branches of the route, or just the part their child will traverse?
+
+**Add Points:**
+	**Primary Actor: **Admin
+**	Goal in context: **Admin will have the ability to add points to a student
+**	Preconditions: **Admin successfully logged in, and student is registered.
+**	Trigger: **Admin enters amounts of points then presses “add points” button
+**	Scenario: **
+1. Admin Successfully logs in
+2. Navigates to the student roster
+3. Selects a student
+4. Enters the amount of points to add
+5. Presses “add points” button
+**	Expectations: **
+1. Admin fails to login
+2. Student is not registered
+**	Open Issues:**
+1. Should there be a text field to log a reason for why admin is adding points
+
 ## Use Case Diagram for the system in correct UML notation, using Lucidchart.
 ![](https://i.imgur.com/T5RsXDu.jpg)
 ## Analysis Class Diagram for the system in correct UML notation, using Lucidchart.
